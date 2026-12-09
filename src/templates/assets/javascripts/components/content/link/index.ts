@@ -157,7 +157,7 @@ function resolve(
  * Mount Link
  *
  * @param el - Link element
- * @param dependencies - Depenendencies
+ * @param dependencies - Dependencies
  *
  * @returns Link component observable
  */
