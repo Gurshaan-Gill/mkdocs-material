@@ -150,7 +150,7 @@ class Post(Page):
 class Excerpt(Page):
 
     # Initialize an excerpt for the given post - we create the Markdown parser
-    # when intitializing the excerpt in order to improve rendering performance
+    # when initializing the excerpt in order to improve rendering performance
     # for excerpts, as they are reused across several different views, because
     # posts might be referenced from multiple different locations
     def __init__(self, post: Post, config: MkDocsConfig, files: Files):
