@@ -101,7 +101,7 @@ def find(listing: Listing) -> tuple[AnchorLink | None, int]:
     injection point, an anchor to host the tags is created and returned.
 
     Arguments:
-        lising: The listing.
+        listing: The listing.
 
     Returns:
         The anchor and index.
