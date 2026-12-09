@@ -335,7 +335,7 @@ class BlogPlugin(BasePlugin[BlogConfig]):
         url_filter = env.filters["url"]
 
         # Patch URL template filter to add support for paginated views, i.e.,
-        # that paginated views never link to themselves but to the main vie
+        # that paginated views never link to themselves but to the main view
         @pass_context
         def url_filter_with_pagination(context: Context, url: str | None):
             page = context["page"]
@@ -694,7 +694,7 @@ class BlogPlugin(BasePlugin[BlogConfig]):
             # Resolve file for link, and throw if the file could not be found -
             # authors can link to other pages, as well as to assets or files of
             # any kind, but it is essential that the file that is linked to is
-            # found, so errors are actually catched and reported
+            # found, so errors are actually caught and reported
             file = files.get_file_from_path(url.path)
             if not file:
                 log.warning(
