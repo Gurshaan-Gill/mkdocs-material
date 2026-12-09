@@ -189,7 +189,7 @@ export function mountSearchQuery(
 
   // Focus search query on label click - note that this is necessary to bring
   // up the keyboard on iOS and other mobile platforms, as the search dialog is
-  // not visible at first, and programatically focusing an input element must
+  // not visible at first, and programmatically focusing an input element must
   // be triggered by a user interaction - see https://t.ly/Cb30n
   const label = getElement("header [for=__search]")
   fromEvent(label, "click")
