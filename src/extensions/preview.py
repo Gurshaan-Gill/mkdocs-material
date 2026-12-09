@@ -89,7 +89,7 @@ class PreviewProcessor(Treeprocessor):
             # Skip, if the configuration defines nothing – we could also fix
             # this in the file filter, but we first fix it here and check if
             # it generalizes well enough to other inclusion/exclusion sites,
-            # because here, it would hinder the ability to automaticaly
+            # because here, it would hinder the ability to automatically
             # include all sources, while excluding specific targets.
             if (
                 not configuration.get("sources") and
