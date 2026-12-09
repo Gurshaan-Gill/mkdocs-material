@@ -47,7 +47,7 @@ class ProjectsFilter(Filter):
 def get_log_for(project: Project):
     log = logging.getLogger("".join(["mkdocs.material.projects", project.slug]))
 
-    # Ensure logger does not propagate messags to parent logger, or messages
+    # Ensure logger does not propagate messages to parent logger, or messages
     # will be printed multiple times, and attach handler with color formatter
     log.propagate = False
     if not log.hasHandlers():
@@ -79,7 +79,7 @@ def get_log_level_for(project: Project):
     if quiet or not project.plugin.log:
         level = logging.ERROR
 
-    # Retun log level
+    # Return log level
     return level
 
 # -----------------------------------------------------------------------------
