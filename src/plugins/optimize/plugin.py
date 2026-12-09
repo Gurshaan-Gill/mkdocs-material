@@ -112,7 +112,7 @@ class OptimizePlugin(BasePlugin[OptimizeConfig]):
         if not self.config.optimize:
             return
 
-        # Filter all optimizable media files and steal reponsibility from MkDocs
+        # Filter all optimizable media files and steal responsibility from MkDocs
         # by removing them from the files collection. Then, start a concurrent
         # job that checks if an image was already optimized and can be returned
         # from the cache, or optimize it accordingly.
