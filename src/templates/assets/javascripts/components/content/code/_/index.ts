@@ -391,7 +391,7 @@ export function mountCodeBlock(
             if (hash.includes(":")) {
               const anchor = document.getElementById(hash.split(":")[0])
               if (anchor) {
-                // this is a hack - we will refactor anchor / targetting as one
+                // this is a hack - we will refactor anchor / targeting as one
                 // of the next big things when merging one of the next goals.
                 // we need to unify how offsets are computed for tooltips and
                 // make the whole experience smoother.
