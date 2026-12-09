@@ -180,7 +180,7 @@ class PrivacyPlugin(BasePlugin[PrivacyConfig]):
 
         # Append all downloaded assets that are not style sheets or scripts to
         # MkDocs's collection of files, making them available to other plugins
-        # for further processing. The remaining exteral assets are patched
+        # for further processing. The remaining external assets are patched
         # before copying, which is done at the end of the build process.
         for file in self.assets:
             _, extension = posixpath.splitext(file.dest_uri)
@@ -327,7 +327,7 @@ class PrivacyPlugin(BasePlugin[PrivacyConfig]):
             return []
 
         # Skip if source path is not set, which might be true for generated
-        # files or for files that were added programatically in plugins
+        # files or for files that were added programmatically in plugins
         if not initiator.abs_src_path:
             return []
 
