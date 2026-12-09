@@ -204,7 +204,7 @@ kbd {
     direction: ltr;
     transition: background-color 125ms;
 
-    // [print]: Wrap text and hide scollbars
+    // [print]: Wrap text and hide scrollbars
     @media print {
       white-space: pre-wrap;
     }
