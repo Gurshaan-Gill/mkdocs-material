@@ -24,6 +24,6 @@ from __future__ import annotations
 # Functions
 # -----------------------------------------------------------------------------
 
-# Filter for coercing everthing that is falsy to an empty string
+# Filter for coercing everything that is falsy to an empty string
 def x_filter(value: str | None):
     return value or ""
