@@ -180,7 +180,7 @@ class SocialPlugin(BasePlugin[SocialConfig]):
         for file in files:
 
             # As of MkDocs 1.6, abs_src_path is optional for generated files,
-            # so we need to exlude them - see https://t.ly/zRYj7
+            # so we need to exclude them - see https://t.ly/zRYj7
             if not file.abs_src_path:
                 continue
 
